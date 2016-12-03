@@ -14,9 +14,9 @@ This set of tools should have the following characteristics:
 * google docs will be used in place of a database
 * there will be no backend
 
-**GitHub pages** are free, and anyone familiar with git should be capable of setting one up, whether or not they're used github in the past. Github pages allow anyone to host a front end site for free.
+**GitHub pages** are free. For anyone used to github or git, it is trival to setup github pages for a repo. Even if you haven't used github or git it shouldn't be hard to setup github pages for a repo. I plan on writing a guide for this project which explains how to do this.
 
-**Google docs** make it easy control access to files, and everyone has a google account. By replacing the backend database with google docs, once google-drive-pages website is put up, allowing users to modify the content on a webpage is the same as giving them access to the google drive file, for that page. 
+**Google docs** are easy to use and edit docs with. Google docs also makes it easy control access to files, and everyone has a google account. By replacing the backend database with google docs, once google-drive-pages website is put up, allowing users to modify the content on a webpage is as simple as giving them access to the google drive file.
 
 
 ## Project Usage
